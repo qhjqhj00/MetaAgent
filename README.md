@@ -467,7 +467,7 @@ We evaluate MetaAgent on the GAIA, WebWalkerQA, and BrowseComp datasets. The res
     <tr>
       <td>Search-o1-32B</td>
       <td>53.8</td>
-      <td><u>44.2</u></td>
+      <td>34.6</td>
       <td><u>16.7</u></td>
       <td>39.8</td>
       <td>43.1</td>
@@ -521,13 +521,15 @@ We evaluate MetaAgent on the GAIA, WebWalkerQA, and BrowseComp datasets. The res
       <td><u>55.0</u></td>
       <td><strong>49.6</strong></td>
       <td><strong>47.9</strong></td>
-      <td><strong>52.1</strong></td>
+      <td><strong>50.3</strong></td>
       <td><strong>7.9</strong></td>
       <td><strong>6.4</strong></td>
       <td><strong>7.1</strong></td>
     </tr>
   </tbody>
 </table>
+
+> **Correction (Dec 2026):** the WebWalkerQA average for MetaAgent was previously listed as 52.1. It is now 50.3, recomputed from the per-difficulty scores in the table (160/280/240 questions for Easy/Medium/Hard). The GAIA Level 2 score of Search-o1-32B was also corrected from 44.2 to 34.6, as reported in the [WebThinker paper](https://arxiv.org/abs/2504.21776).
 
 
 
